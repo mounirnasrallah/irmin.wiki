@@ -2,7 +2,9 @@
 ### _The kryptonite for protect your data of nasties_
 
 
-## Meeting of 15 April 2015.
+
+##Meetings
+### Meeting of 15 April 2015.
 _With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
 
 The subjects of this meeting were : 
@@ -12,13 +14,13 @@ The subjects of this meeting were :
 * Wich difficulties we can have if we split a big blob into different blobs with the same size (and add padding if needed) 
 * How restrict the different cipher blocks modes 
 
-## How retrieve the key
+#### How retrieve the key
 Because we need to retrieve the key and it should be persistant, we can use the Irmin Config module (Ir_conf).
 We need to store two values : 
 * The method for retrieving the key (from file, from the command line environment, from MirageOS,...)
 * The value, like the path of the file, etc... 
 
-## How manage the different result from cipher blocks modes 
+### How manage the different result from cipher blocks modes 
 
 The main problem, it's that we have different inputs from each cipher blocks modes.
 
