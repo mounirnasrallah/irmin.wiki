@@ -5,10 +5,10 @@
 
 | Table of contents |
 |:-------------------|
-| [Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
-| [Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
-| [Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
-| [Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+| [Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#context)|
+| [Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#introduction)|
+| [Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#architecture)|
+| [Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#security)|
 | [Meetings](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
 
 
@@ -22,7 +22,7 @@
 
 | Dates |
 |:-------------------|
-| [15 April 2015](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+| [15 April 2015](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meeting-of-15-april-2015)|
 
 ## Meeting of 15 April 2015.
 _With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
