@@ -1,10 +1,8 @@
 # Krypto Module 
-### _The kryptonite for protect your data of nasties_
+_The kryptonite for protect your data of nasties_
 
-
-
-##Meetings
-### Meeting of 15 April 2015.
+# Meetings
+## Meeting of 15 April 2015.
 _With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
 
 The subjects of this meeting were : 
@@ -14,7 +12,7 @@ The subjects of this meeting were :
 * Wich difficulties we can have if we split a big blob into different blobs with the same size (and add padding if needed) 
 * How restrict the different cipher blocks modes 
 
-#### How retrieve the key
+### How retrieve the key
 Because we need to retrieve the key and it should be persistant, we can use the Irmin Config module (Ir_conf).
 We need to store two values : 
 * The method for retrieving the key (from file, from the command line environment, from MirageOS,...)
