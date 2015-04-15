@@ -1,4 +1,5 @@
-# Krypto Module (The kryptonite for protect your data of nasties)
+# Krypto Module 
+### _The kryptonite for protect your data of nasties_
 
 
 ## Meeting of 15 April 2015.
