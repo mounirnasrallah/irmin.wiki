@@ -1,19 +1,20 @@
 # Krypto Module 
 ####_The kryptonite for protect your data of nasties_
 
-```
-Table of contents : 
-[Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-[Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-[Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-[Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-[Meetings](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-```
+
+<div style="color:#eeeeee;">
+ Table of contents : 
+ [Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+ [Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+ [Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+ [Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+ [Meetings](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+</div>
 
 # Context
 # Introduction
 # Architecture
-![](http://mounirnasrallah.com/wp-content/uploads/2015/04/architecture_intern_krypto.jpg)
+![](http://mounirnasrallah.com/wp-content/uploads/2015/04/architecture_intern_krypto_min.jpg)
 # Security
 
 # Meetings
