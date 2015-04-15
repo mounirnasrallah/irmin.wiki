@@ -1,4 +1,4 @@
-# Irmin Krypto Module (Kryptonite)
+# Krypto Module (The kryptonite for protect your data of nasties)
 
 
 ## Meeting of 15 April 2015.
@@ -69,8 +69,7 @@ val blit: t -> int -> t -> int -> int -> unit
 
 ## Wich mode it's better for security and performances
 The best mode it's probably CTR Mode, because we shall be able to parallelise the encryption and decryption.
-
-## Wich difficulties we can have if we split a big blob into different blobs with the same size
-
+We have to explore the XTS mode ...
 
 ## Conclusion
+Right now, we will only use the CTR mode. 
