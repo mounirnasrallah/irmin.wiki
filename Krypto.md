@@ -68,9 +68,9 @@ val blit: t -> int -> t -> int -> int -> unit
     a valid segment of [dst]. *)
 ```
 
-## Wich mode it's better for security and performances
+### Wich mode it's better for security and performances
 The best mode it's probably CTR Mode, because we shall be able to parallelise the encryption and decryption.
 We have to explore the XTS mode ...
 
-## Conclusion
+### Conclusion
 Right now, we will only use the CTR mode. 
