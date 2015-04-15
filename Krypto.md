@@ -1,15 +1,16 @@
 # Krypto Module 
-####_The kryptonite for protect your data of nasties_
+###_The kryptonite for protect your data of nasties_
 
 
-<div style="color:#eeeeee;">
- Table of contents : 
- [Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
- [Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
- [Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
- [Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
- [Meetings](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-</div>
+
+| Table of contents |
+|:-------------------|
+| [Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+| [Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+| [Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+| [Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+| [Meetings](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+
 
 # Context
 # Introduction
@@ -18,9 +19,11 @@
 # Security
 
 # Meetings
-```
-[15 April 2015](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
-```
+
+| Dates |
+|:-------------------|
+| [15 April 2015](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)|
+
 ## Meeting of 15 April 2015.
 _With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
 
