@@ -1,7 +1,25 @@
 # Krypto Module 
 ####_The kryptonite for protect your data of nasties_
 
+```
+Table of contents : 
+[Context](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+[Introduction](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+[Architecture](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+[Security](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+[Meetings](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+```
+
+# Context
+# Introduction
+# Architecture
+![](http://mounirnasrallah.com/wp-content/uploads/2015/04/architecture_intern_krypto.jpg)
+# Security
+
 # Meetings
+```
+[15 April 2015](https://github.com/nasrallahmounir/irmin/wiki/Krypto#meetings)
+```
 ## Meeting of 15 April 2015.
 _With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
 
