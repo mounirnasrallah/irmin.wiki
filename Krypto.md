@@ -1,7 +1,7 @@
 # Irmin Krypto Module (Kryptonite)
 
 
-## Meeting 15th of April 2015.
+## Meeting of 15 April 2015.
 _With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
 
 The subjects of this meeting were : 
