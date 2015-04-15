@@ -15,8 +15,8 @@ The main problem, it's that we have different inputs from each cipher blocks mod
 For example : 
 
 When we use ECB Mode, although it's not recommended for security reasons: 
-    val encrypt : key:key -> Cstruct.t -> Cstruct.t
-    val decrypt : key:key -> Cstruct.t -> Cstruct.t
+     val encrypt : key:key -> Cstruct.t -> Cstruct.t
+     val decrypt : key:key -> Cstruct.t -> Cstruct.t
 ![](http://upload.wikimedia.org/wikipedia/commons/c/c4/Ecb_encryption.png)
 ![](http://upload.wikimedia.org/wikipedia/commons/6/66/Ecb_decryption.png)
 
