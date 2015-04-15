@@ -2,7 +2,7 @@
 
 
 ## Meeting 15th of April 2015.
-With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah.
+_With Thomas Gazagnaire, Hannes Mehnert, Mounir Nasr Allah._
 
 The subjects of this meeting were : 
 * How retrieve the key
